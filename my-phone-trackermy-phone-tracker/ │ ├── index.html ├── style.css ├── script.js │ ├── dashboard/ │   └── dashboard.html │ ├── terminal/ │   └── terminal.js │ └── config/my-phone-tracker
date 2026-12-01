@@ -1,0 +1,14 @@
+my-phone-tracker/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── dashboard/
+│   └── dashboard.html
+│
+├── terminal/
+│   └── terminal.js
+│
+└── config/
+    └── firebase.js
